@@ -24,7 +24,7 @@ ore-skills 直下を plugin root にすると、リポジトリ自身のプロ�
 | `git-conventions.md` | ブランチ prefix、Conventional Commits、commit 前の branch 確認 |
 | `dev-environment.md` | Docker で統一、ローカルを汚さない、スモールスタート |
 | `architecture-defaults.md` | FastAPI / REST+OpenAPI / **LLM はモデル名を固定せず選定基準で書く** |
-| `project-governance.md` | Linear が正典、lane:1/2/3、ready label、CI で自動実行 |
+| `project-governance.md` | 目的を先に問う、課題は種類に分けてから決める、Linear が正典、lane:1/2/3、ready label、CI で自動実行 |
 | `model-routing.md` | Fusion 型のモデル配分（指揮はフロンティア、サブエージェントは安価階層）とコンテキスト予算 |
 
 すべて `trigger: always_on`。
