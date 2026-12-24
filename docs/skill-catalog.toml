@@ -60,6 +60,10 @@ plugin_bundle = "core"
 origin = "owlclaw PR #180 (adapted)"
 channel = "stable"
 
+[skills.vault-search]
+origin = "obsidian-graphrag PSN-225"
+channel = "experimental"
+
 [skills.video-summary]
 origin = "既存・手動抽出"
 channel = "stable"
