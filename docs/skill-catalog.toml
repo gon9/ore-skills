@@ -25,6 +25,10 @@ plugin_bundle = "core"
 origin = "既存・手動抽出"
 channel = "stable"
 
+[skills.meta-self]
+origin = "PSN-275"
+channel = "experimental"
+
 [skills.obsidian-triage]
 origin = "obsidian"
 channel = "stable"
